@@ -11,11 +11,10 @@ HOMEPAGE="https://github.com/qualcomm/fastrpc"
 SRC_URI="https://github.com/qualcomm/fastrpc/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 
 S="${WORKDIR}/fastrpc-${PV}"
-
-KEYWORDS="arm64"
-
 LICENSE="BSD"
 SLOT="0"
+KEYWORDS="arm64"
+
 RESTRICT="mirror"
 
 RDEPEND="
@@ -52,17 +51,16 @@ src_install() {
 pkg_postinst() {
 	udev_reload
 
-        elog "Remember to configure ADSP_LIBRARY_PATH for adsprpcd_audiopd.service."
-        elog "  /etc/systemd/system/adsprpcd_audiopd.service.d/override.conf"
-        elog ""
-        elog "  [Service]"
-        elog "  Environment=ADSP_LIBRARY_PATH=/lib/firmware/updates/qcom/glymur/ASUSTeK/<MODEL>/ADSP"
-        elog ""
-        elog "Followed by: systemctl daemon-reload"
+	elog "Remember to configure ADSP_LIBRARY_PATH for adsprpcd_audiopd.service."
+	elog "  /etc/systemd/system/adsprpcd_audiopd.service.d/override.conf"
+	elog ""
+	elog "  [Service]"
+	elog "  Environment=ADSP_LIBRARY_PATH=/lib/firmware/updates/qcom/glymur/ASUSTeK/<MODEL>/ADSP"
+	elog ""
+	elog "Followed by: systemctl daemon-reload"
 
 }
 
 pkg_postrm() {
 	udev_reload
 }
-

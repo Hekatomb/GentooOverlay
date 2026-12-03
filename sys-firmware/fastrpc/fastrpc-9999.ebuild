@@ -10,10 +10,9 @@ HOMEPAGE="https://github.com/qualcomm/fastrpc"
 EGIT_REPO_URI="https://github.com/qualcomm/fastrpc.git"
 EGIT_BRANCH="development"
 
-KEYWORDS="~arm64"
-
 LICENSE="BSD"
 SLOT="0"
+KEYWORDS="~arm64"
 
 RDEPEND="
 	acct-group/fastrpc
