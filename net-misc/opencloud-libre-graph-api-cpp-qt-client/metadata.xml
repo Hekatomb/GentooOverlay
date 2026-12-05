@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>hekatombe@gmail.com</email>
+		<name>Troels Vognbjerg</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">opencloud-eu/libre-graph-api-cpp-qt-client</remote-id>
+	</upstream>
+</pkgmetadata>
