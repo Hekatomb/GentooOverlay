@@ -22,7 +22,7 @@ RDEPEND="
 	>=dev-libs/qtkeychain-0.13:=[keyring?,qt6(+)]
 	>=dev-qt/qtbase-6.8:6[concurrent,dbus,gui,network,ssl,widgets,xml]
 	>=dev-qt/qtdeclarative-6.8:6[widgets]
-	>=net-libs/libre-graph-api-cpp-qt-client-1.0.4
+	>=net-libs/opencloud-libre-graph-api-cpp-qt-client-1.0.8
 	sys-fs/inotify-tools
 	virtual/zlib:=
 "
