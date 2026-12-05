@@ -13,8 +13,8 @@ S="${WORKDIR}/desktop-${PV}"
 LICENSE="CC-BY-3.0 GPL-2+"
 SLOT="0"
 KEYWORDS="~amd64 ~arm64"
-IUSE="keyring"
-RESTRICT="test mirrors"
+IUSE="keyring http2"
+RESTRICT="test mirror"
 
 RDEPEND="
 	>=dev-db/sqlite-3.9:3
@@ -38,7 +38,7 @@ src_configure() {
 		-DWITH_AUTO_UPDATER=OFF
 		-DWITH_UPDATE_NOTIFICATION=OFF
 		-DWITH_CRASHREPORTER=OFF
-		-DWITH_HTTP2=OFF
+		-DWITH_HTTP2=$(usex http2)
 		-DVIRTUAL_FILE_SYSTEM_PLUGINS=off
 		-DKDE_INSTALL_SYSCONFDIR=/etc
 	)
